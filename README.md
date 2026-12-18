@@ -1,3 +1,5 @@
+> **Earlier prototype.** The maintained version, with the improved map layout and bottom-nav spacing, is in [smartparking](https://github.com/potendlamahesh/smartparking).
+
 # SmartPark Web
 
 ## Structure
